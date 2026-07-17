@@ -15,7 +15,7 @@
     "author": "shtepsil",
     "repository": {
         "type": "git",
-        "url": "https://github.com/shtepsil/logger"
+        "url": "git+https://github.com/shtepsil/logger.git"
     },
     "scripts": {
         "test": "echo \"No tests yet\""
