@@ -1,0 +1,23 @@
+{
+    "name": "@shtepsil/logger",
+    "version": "1.0.0",
+    "description": "Simple namespace logger for JavaScript applications",
+    "type": "module",
+    "main": "./src/index.js",
+    "license": "MIT",
+    "keywords": [
+        "logger",
+        "logging",
+        "debug",
+        "namespace",
+        "javascript"
+    ],
+    "author": "shtepsil",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/shtepsil/logger"
+    },
+    "scripts": {
+        "test": "echo \"No tests yet\""
+    }
+}
